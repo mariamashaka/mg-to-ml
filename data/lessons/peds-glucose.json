@@ -1,0 +1,334 @@
+{
+ "id": "peds-glucose",
+ "title": {
+  "ru": "Регуляция глюкозы",
+  "en": "Glucose regulation"
+ },
+ "blocks": [
+  {
+   "type": "case",
+   "q": {
+    "ru": "Ребёнку 6 лет. Гастроэнтерит, почти сутки не ел, вялый. Глюкометр: 2,9 ммоль/л. Откуда тело должно было брать глюкозу и почему не хватило?",
+    "en": "A 6-year-old with gastroenteritis, barely ate for almost a day, lethargic. Glucometer: 2.9 mmol/L. Where should glucose have come from, and why was it not enough?"
+   },
+   "a": [
+    {
+     "ru": "Сначала печень расщепляет гликоген (гликогенолиз, glycogenolysis)",
+     "en": "First the liver breaks down glycogen (glycogenolysis)"
+    },
+    {
+     "ru": "Потом печень и почки строят новую глюкозу (глюконеогенез, gluconeogenesis)",
+     "en": "Then liver and kidneys make new glucose (gluconeogenesis)"
+    },
+    {
+     "ru": "У ребёнка запас гликогена мал, а мозг большой и ест много глюкозы",
+     "en": "A child has small glycogen stores and a large, glucose-hungry brain"
+    },
+    {
+     "ru": "Кетоны при этом ожидаемы: запасное топливо",
+     "en": "Ketones are expected here: the back-up fuel"
+    },
+    {
+     "ru": "Низкий сахар БЕЗ кетонов: думать про гиперинсулинизм (hyperinsulinism) или нарушение окисления жирных кислот (fatty acid oxidation disorder)",
+     "en": "Low glucose WITHOUT ketones: think hyperinsulinism or a fatty acid oxidation disorder"
+    }
+   ]
+  },
+  {
+   "type": "flow",
+   "h": {
+    "ru": "Механизм: кто что делает",
+    "en": "Mechanism: who does what"
+   },
+   "steps": [
+    {
+     "icon": "pancreas",
+     "t": {
+      "ru": "Поели: глюкоза растёт, β-клетки (beta cells) поджелудочной дают инсулин (insulin)",
+      "en": "After food: glucose rises, pancreatic beta cells release insulin"
+     }
+    },
+    {
+     "icon": "muscle",
+     "t": {
+      "ru": "Мышцы и жир открывают транспортёр GLUT4 (glucose transporter 4) и забирают глюкозу",
+      "en": "Muscle and fat move GLUT4 (glucose transporter 4) to the surface and take glucose up"
+     }
+    },
+    {
+     "icon": "liver",
+     "t": {
+      "ru": "Печень запасает гликоген. Инсулин тормозит новую глюкозу и кетоны",
+      "en": "Liver stores glycogen. Insulin stops new glucose and ketone production"
+     }
+    },
+    {
+     "icon": "pancreas",
+     "t": {
+      "ru": "Голод: инсулин падает, α-клетки (alpha cells) дают глюкагон (glucagon)",
+      "en": "Fasting: insulin falls, alpha cells release glucagon"
+     }
+    },
+    {
+     "icon": "liver",
+     "t": {
+      "ru": "Печень отдаёт глюкозу в кровь",
+      "en": "Liver releases glucose into the blood"
+     }
+    },
+    {
+     "icon": "brain",
+     "t": {
+      "ru": "Мозг берёт глюкозу без инсулина, поэтому первым страдает от низкого сахара",
+      "en": "Brain takes glucose without insulin, so it suffers first when glucose is low"
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "h": {
+    "ru": "Кто ещё поднимает сахар",
+    "en": "Other hormones that raise glucose"
+   },
+   "items": [
+    {
+     "ru": "Адреналин (adrenaline): за минуты",
+     "en": "Adrenaline: within minutes"
+    },
+    {
+     "ru": "Кортизол (cortisol) и гормон роста (growth hormone): за часы. Отсюда «феномен утренней зари» (dawn phenomenon)",
+     "en": "Cortisol and growth hormone: over hours. Hence the dawn phenomenon"
+    },
+    {
+     "ru": "Натощак в норме примерно 3,9–5,6 ммоль/л",
+     "en": "Normal fasting glucose is about 3.9–5.6 mmol/L"
+    }
+   ]
+  },
+  {
+   "type": "case",
+   "q": {
+    "ru": "Инсулина почти нет. Что будет с глюкозой крови, с жиром и с мочой?",
+    "en": "There is almost no insulin. What happens to blood glucose, fat and urine?"
+   },
+   "a": [
+    {
+     "ru": "Мышцы и жир не берут глюкозу, печень продолжает её выдавать: сахар растёт",
+     "en": "Muscle and fat do not take up glucose, the liver keeps releasing it: glucose rises"
+    },
+    {
+     "ru": "Выше почечного порога (renal threshold, около 10 ммоль/л) глюкоза уходит в мочу и тянет воду: полиурия, жажда, обезвоживание",
+     "en": "Above the renal threshold (about 10 mmol/L) glucose spills into urine and drags water: polyuria, thirst, dehydration"
+    },
+    {
+     "ru": "Жир расщепляется без тормоза: кетоны, ацидоз, похудание",
+     "en": "Fat breakdown is unchecked: ketones, acidosis, weight loss"
+    },
+    {
+     "ru": "Это и есть путь к диабетическому кетоацидозу (diabetic ketoacidosis, DKA)",
+     "en": "This is the road to diabetic ketoacidosis (DKA)"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "h": "diag",
+   "title": {
+    "ru": "Низкий сахар",
+    "en": "Low glucose"
+   },
+   "ideal": [
+    {
+     "ru": "Глюкоза плазмы в лаборатории",
+     "en": "Laboratory plasma glucose"
+    },
+    {
+     "ru": "Причина неясна: «критический образец» до лечения: инсулин, С-пептид (C-peptide), кетоны крови (β-гидроксибутират, beta-hydroxybutyrate), кортизол, гормон роста, свободные жирные кислоты, лактат, аммиак",
+     "en": "Cause unclear: critical sample before treatment: insulin, C-peptide, beta-hydroxybutyrate, cortisol, growth hormone, free fatty acids, lactate, ammonia"
+    }
+   ],
+   "real": [
+    {
+     "ru": "Глюкометр",
+     "en": "Glucometer"
+    },
+    {
+     "ru": "Кетоны по тест-полоске мочи",
+     "en": "Urine ketone strip"
+    }
+   ],
+   "watch": [
+    {
+     "ru": "Глюкометр на низких значениях неточен",
+     "en": "Glucometers are less accurate at low values"
+    },
+    {
+     "ru": "Лечение не задерживать ради анализов",
+     "en": "Never delay treatment for samples"
+    }
+   ]
+  },
+  {
+   "type": "case",
+   "q": {
+    "ru": "Подросток с диабетом после футбола: дрожит, потный, злится. Через 10 минут путает слова. Почему симптомы именно в таком порядке?",
+    "en": "A teenager with diabetes after football: shaky, sweaty, irritable. Ten minutes later muddles words. Why this order?"
+   },
+   "a": [
+    {
+     "ru": "Сначала адреналин (adrenaline): дрожь, пот, сердцебиение, голод. Это сигнал тревоги",
+     "en": "First adrenaline: tremor, sweating, palpitations, hunger. The alarm"
+    },
+    {
+     "ru": "Потом мозгу не хватает топлива (нейрогликопения, neuroglycopenia): спутанность, странное поведение, судороги, кома",
+     "en": "Then the brain runs out of fuel (neuroglycopenia): confusion, odd behaviour, seizures, coma"
+    },
+    {
+     "ru": "Речь уже путается: действовать сразу",
+     "en": "Speech is already affected: act now"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "h": "treat",
+   "title": {
+    "ru": "Ребёнок с диабетом (ISPAD: International Society for Pediatric and Adolescent Diabetes)",
+    "en": "Child with diabetes (ISPAD: International Society for Pediatric and Adolescent Diabetes)"
+   },
+   "ideal": [
+    {
+     "ru": "Порог лечения: ниже 3,9 ммоль/л",
+     "en": "Treat below 3.9 mmol/L"
+    },
+    {
+     "ru": "В сознании: быстрая глюкоза 0,3 г/кг внутрь, перепроверить через 15 минут",
+     "en": "Conscious: fast-acting glucose 0.3 g/kg by mouth, recheck in 15 minutes"
+    },
+    {
+     "ru": "Тяжёлая, есть вена: 10% глюкоза 2 мл/кг внутривенно",
+     "en": "Severe with IV access: 10% glucose 2 mL/kg IV"
+    },
+    {
+     "ru": "Тяжёлая, без вены: глюкагон 1 мг при весе от 25 кг, 0,5 мг меньше 25 кг",
+     "en": "Severe without access: glucagon 1 mg if 25 kg or more, 0.5 mg if under 25 kg"
+    }
+   ],
+   "real": [
+    {
+     "ru": "Нет глюкозы в таблетках: сахар в воде, сок, сладкая газировка",
+     "en": "No glucose tablets: sugar in water, juice, sweet soda"
+    },
+    {
+     "ru": "Нет глюкагона и вены: сахар под язык, зонд, везти дальше",
+     "en": "No glucagon or IV: sugar under the tongue, nasogastric tube, refer"
+    }
+   ],
+   "watch": [
+    {
+     "ru": "Без сознания ничего не вливать в рот",
+     "en": "Nothing to drink if unconscious"
+    },
+    {
+     "ru": "После подъёма сахара покормить",
+     "en": "Give food once glucose is back up"
+    }
+   ]
+  },
+  {
+   "type": "practice",
+   "h": "treat",
+   "title": {
+    "ru": "Больной ребёнок без диабета (ВОЗ: Всемирная организация здравоохранения)",
+    "en": "Sick child without diabetes (WHO: World Health Organization)"
+   },
+   "ideal": [
+    {
+     "ru": "Порог: ниже 2,5 ммоль/л, при тяжёлом недоедании ниже 3,0",
+     "en": "Threshold: below 2.5 mmol/L, or 3.0 in severe malnutrition"
+    },
+    {
+     "ru": "10% глюкоза 5 мл/кг внутривенно, перепроверить через 30 минут",
+     "en": "10% glucose 5 mL/kg IV, recheck in 30 minutes"
+    }
+   ],
+   "real": [
+    {
+     "ru": "Нет вены: сахар под язык или сладкий раствор по зонду",
+     "en": "No IV: sublingual sugar, or sugar solution by nasogastric tube"
+    },
+    {
+     "ru": "Нет глюкометра, а признаки есть: лечить как гипогликемию",
+     "en": "No glucometer but signs present: treat as hypoglycaemia"
+    }
+   ],
+   "watch": [
+    {
+     "ru": "Объём другой, чем при диабете: 5 мл/кг против 2 мл/кг",
+     "en": "The volume differs from diabetes: 5 mL/kg vs 2 mL/kg"
+    },
+    {
+     "ru": "Наш ребёнок с 2,9 выше порога ВОЗ, но уже низко: поить сладким, кормить, перепроверить",
+     "en": "Our child at 2.9 is above the WHO cut-off but already low: sweet fluids, feed, recheck"
+    }
+   ]
+  }
+ ],
+ "review": [
+  {
+   "q": {
+    "ru": "Голодает 12 часов. Два главных источника глюкозы?",
+    "en": "Fasting 12 hours. Two main sources of glucose?"
+   },
+   "a": {
+    "ru": "Гликогенолиз и глюконеогенез",
+    "en": "Glycogenolysis and gluconeogenesis"
+   }
+  },
+  {
+   "q": {
+    "ru": "Гипогликемия без кетонов. О чём думать?",
+    "en": "Hypoglycaemia without ketones. What to think of?"
+   },
+   "a": {
+    "ru": "Гиперинсулинизм, нарушение окисления жирных кислот",
+    "en": "Hyperinsulinism, fatty acid oxidation disorder"
+   }
+  },
+  {
+   "q": {
+    "ru": "Почему при нехватке инсулина полиурия?",
+    "en": "Why polyuria without insulin?"
+   },
+   "a": {
+    "ru": "Глюкоза выше почечного порога тянет воду в мочу",
+    "en": "Glucose above the renal threshold drags water into urine"
+   }
+  },
+  {
+   "q": {
+    "ru": "10% глюкоза: сколько мл/кг при диабете и у больного ребёнка без диабета?",
+    "en": "10% glucose: mL/kg in diabetes vs a sick child without diabetes?"
+   },
+   "a": {
+    "ru": "2 мл/кг (ISPAD) и 5 мл/кг (ВОЗ)",
+    "en": "2 mL/kg (ISPAD) and 5 mL/kg (WHO)"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "t": "ISPAD 2022: hypoglycaemia",
+   "u": "https://www.ispad.org/asset/7C4CB688%2D460C%2D425D%2DB2687C005B8E2B41"
+  },
+  {
+   "t": "WHO: intravenous glucose chart (Pocket book)",
+   "u": "https://www.ncbi.nlm.nih.gov/books/NBK154450/"
+  },
+  {
+   "t": "WHO: sublingual sugar",
+   "u": "https://www.ncbi.nlm.nih.gov/books/n/whoccc/ch11"
+  }
+ ]
+}

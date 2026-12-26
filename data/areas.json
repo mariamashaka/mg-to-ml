@@ -1,0 +1,215 @@
+[
+ {
+  "id": "peds-endo",
+  "icon": "drop",
+  "title": {
+   "ru": "Эндокринология: дети",
+   "en": "Paediatric endocrinology"
+  },
+  "topics": [
+   {
+    "id": "peds-glucose",
+    "title": {
+     "ru": "Регуляция глюкозы",
+     "en": "Glucose regulation"
+    },
+    "level": "self",
+    "lesson": "peds-glucose"
+   },
+   {
+    "id": "peds-t1d",
+    "title": {
+     "ru": "Диабет 1-го типа",
+     "en": "Type 1 diabetes"
+    },
+    "level": "self"
+   },
+   {
+    "id": "peds-dka",
+    "title": {
+     "ru": "Диабетический кетоацидоз",
+     "en": "Diabetic ketoacidosis (DKA)"
+    },
+    "level": "self"
+   },
+   {
+    "id": "peds-hypo",
+    "title": {
+     "ru": "Гипогликемия",
+     "en": "Hypoglycaemia"
+    },
+    "level": "self"
+   },
+   {
+    "id": "peds-insulin",
+    "title": {
+     "ru": "Инсулины и дозы",
+     "en": "Insulin therapy"
+    },
+    "level": "start"
+   },
+   {
+    "id": "peds-sickday",
+    "title": {
+     "ru": "Питание, нагрузка, дни болезни",
+     "en": "Food, exercise, sick day rules"
+    },
+    "level": "self"
+   },
+   {
+    "id": "peds-compl",
+    "title": {
+     "ru": "Осложнения и наблюдение",
+     "en": "Complications and follow-up"
+    },
+    "level": "start"
+   },
+   {
+    "id": "peds-mono",
+    "title": {
+     "ru": "Моногенный диабет",
+     "en": "Monogenic diabetes"
+    },
+    "level": "refer"
+   },
+   {
+    "id": "peds-school",
+    "title": {
+     "ru": "Диабетическая школа для семьи",
+     "en": "Diabetes education for families"
+    },
+    "level": "self"
+   },
+   {
+    "id": "peds-thyroid",
+    "title": {
+     "ru": "Щитовидная железа",
+     "en": "Thyroid"
+    },
+    "level": "self"
+   }
+  ]
+ },
+ {
+  "id": "adult",
+  "icon": "adult",
+  "title": {
+   "ru": "Взрослая терапия",
+   "en": "Adult medicine"
+  },
+  "topics": [
+   {
+    "id": "ad-t2d",
+    "title": {
+     "ru": "Диабет 2-го типа",
+     "en": "Type 2 diabetes"
+    },
+    "level": "self"
+   },
+   {
+    "id": "ad-htn",
+    "title": {
+     "ru": "Гипертония",
+     "en": "Hypertension"
+    },
+    "level": "self"
+   },
+   {
+    "id": "ad-hhs",
+    "title": {
+     "ru": "Гиперосмолярное гипергликемическое состояние",
+     "en": "Hyperosmolar hyperglycaemic state (HHS)"
+    },
+    "level": "self"
+   },
+   {
+    "id": "ad-obes",
+    "title": {
+     "ru": "Ожирение",
+     "en": "Obesity"
+    },
+    "level": "self"
+   },
+   {
+    "id": "ad-thyroid",
+    "title": {
+     "ru": "Щитовидная железа у взрослых",
+     "en": "Thyroid disease in adults"
+    },
+    "level": "self"
+   }
+  ]
+ },
+ {
+  "id": "kidney",
+  "icon": "kidney",
+  "title": {
+   "ru": "Почки",
+   "en": "Nephrology"
+  },
+  "topics": []
+ },
+ {
+  "id": "heart",
+  "icon": "heart",
+  "title": {
+   "ru": "Сердце",
+   "en": "Cardiology"
+  },
+  "topics": []
+ },
+ {
+  "id": "skin",
+  "icon": "skin",
+  "title": {
+   "ru": "Кожа",
+   "en": "Dermatology"
+  },
+  "topics": []
+ },
+ {
+  "id": "neuro",
+  "icon": "brain",
+  "title": {
+   "ru": "Неврология",
+   "en": "Neurology"
+  },
+  "topics": []
+ },
+ {
+  "id": "neonat",
+  "icon": "baby",
+  "title": {
+   "ru": "Новорождённые",
+   "en": "Neonatology"
+  },
+  "topics": []
+ },
+ {
+  "id": "lungs",
+  "icon": "lungs",
+  "title": {
+   "ru": "Лёгкие",
+   "en": "Pulmonology"
+  },
+  "topics": []
+ },
+ {
+  "id": "allergy",
+  "icon": "flower",
+  "title": {
+   "ru": "Аллергология",
+   "en": "Allergology"
+  },
+  "topics": []
+ },
+ {
+  "id": "obst",
+  "icon": "mother",
+  "title": {
+   "ru": "Акушерство",
+   "en": "Obstetrics"
+  },
+  "topics": []
+ }
+]

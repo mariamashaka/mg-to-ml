@@ -1,0 +1,114 @@
+{
+ "app": {
+  "ru": "Мед-зал",
+  "en": "Med Gym"
+ },
+ "review": {
+  "ru": "Повторить сегодня",
+  "en": "Review today"
+ },
+ "nothing": {
+  "ru": "Повторять пока нечего",
+  "en": "Nothing to review yet"
+ },
+ "new": {
+  "ru": "не трогала",
+  "en": "not started"
+ },
+ "passed": {
+  "ru": "прошла",
+  "en": "passed"
+ },
+ "done": {
+  "ru": "повторила",
+  "en": "reviewed"
+ },
+ "back": {
+  "ru": "Назад",
+  "en": "Back"
+ },
+ "soon": {
+  "ru": "Урок ещё не готов",
+  "en": "Lesson not ready yet"
+ },
+ "topicsSoon": {
+  "ru": "Темы ещё распишем",
+  "en": "Topics to be added"
+ },
+ "self": {
+  "ru": "веду сама",
+  "en": "I manage"
+ },
+ "start": {
+  "ru": "начинаю и направляю",
+  "en": "start and refer"
+ },
+ "refer": {
+  "ru": "узнаю и направляю",
+  "en": "recognise and refer"
+ },
+ "think": {
+  "ru": "Сначала ответь сама",
+  "en": "Answer first"
+ },
+ "placeholder": {
+  "ru": "Твой ответ (можно коротко)",
+  "en": "Your answer (short is fine)"
+ },
+ "show": {
+  "ru": "Показать разбор",
+  "en": "Show explanation"
+ },
+ "diag": {
+  "ru": "Диагностика",
+  "en": "Diagnosis"
+ },
+ "treat": {
+  "ru": "Лечение",
+  "en": "Treatment"
+ },
+ "ideal": {
+  "ru": "В идеале",
+  "en": "Ideally"
+ },
+ "real": {
+  "ru": "На практике",
+  "en": "In practice"
+ },
+ "watch": {
+  "ru": "Чем рискуем и за чем следить",
+  "en": "Risks and what to watch"
+ },
+ "finish": {
+  "ru": "Урок пройден",
+  "en": "Mark as passed"
+ },
+ "finished": {
+  "ru": "Отмечено. Повторим завтра.",
+  "en": "Saved. Review tomorrow."
+ },
+ "first": {
+  "ru": "Открой разбор всех случаев, чтобы отметить урок",
+  "en": "Open every case explanation to mark the lesson"
+ },
+ "knew": {
+  "ru": "Вспомнила",
+  "en": "I remembered"
+ },
+ "forgot": {
+  "ru": "Не вспомнила",
+  "en": "I forgot"
+ },
+ "sources": {
+  "ru": "Источники",
+  "en": "Sources"
+ },
+ "allDone": {
+  "ru": "На сегодня всё",
+  "en": "All done for today"
+ },
+ "error": {
+  "ru": "Не получилось загрузить данные",
+  "en": "Could not load the data"
+ }
+}
